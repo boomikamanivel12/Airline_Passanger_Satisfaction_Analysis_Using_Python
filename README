@@ -1,0 +1,96 @@
+                                                                         ✈️ Airline Passenger Satisfaction Analysis Using Python
+
+ 📌 Project Overview
+This project analyzes 129,880 airline passenger records to understand customer satisfaction, airline service ratings, travel classes, and flight delays using Python. The analysis uses data cleaning, exploratory data analysis (EDA), KPI calculations, and visualizations to identify patterns in passenger experience.
+
+🎯 Objectives
+- Analyze passenger satisfaction levels and travel preferences.
+- Identify airline services with low average ratings.
+- Examine the relationship between flight delays and satisfaction.
+- Compare satisfaction across travel classes and customer types.
+- Generate insights to support data-driven decisions.
+
+🛠️ Technologies & Libraries
+- **Python** – Data analysis
+- **Pandas** – Data manipulation and cleaning
+- **NumPy** – Numerical operations
+- **Matplotlib** – Data visualization
+- **Seaborn** – Statistical visualization
+- **Jupyter Notebook** – Interactive analysis
+
+ 📂 Project Structure
+Airline-Passenger-Satisfaction-Analysis/
+├── data/
+│   ├── raw/
+│   │   └── airline_passenger_satisfaction.csv.xlsx
+│   └── processed/
+├── notebooks/
+│   └── airline_satisfaction_analysis.ipynb
+├── outputs/
+│   └── charts/
+├── requirements.txt
+├── .gitignore
+├── LICENSE
+└── README.md
+
+
+📊 Dataset
+- Total records:129,880
+- Total columns: 24
+- Target variable: Satisfaction
+- Data categories: Passenger demographics, travel details, service ratings, and flight delays.
+
+🧹 Data Cleaning
+- Checked missing values, data types, and duplicate records.
+- Identified 393 missing values in the `Arrival Delay` column.
+- Created a cleaned dataset and used median imputation for missing arrival-delay values.
+- Preserved the original dataset for reference.
+
+Note: Imputed delay values are estimates, not actual observations.*
+
+📈 Analysis Performed
+1. Passenger satisfaction by travel class.
+2. Satisfaction by customer type.
+3. Average ratings across airline services.
+4. Satisfaction by departure-delay category.
+5. Satisfaction by type of travel.
+6. KPI calculations for satisfaction and flight delays.
+
+💡 Key Performance Indicators (KPIs)
+- Total passenger records
+- Number of satisfied passengers
+- Passenger satisfaction rate
+- Average departure delay
+- Average arrival delay
+
+▶️ How to Run the Project
+
+Step 1: Clone or download this repository.
+
+Step 2: Install the required libraries.
+
+pip install -r requirements.txt
+
+Step 3: Launch Jupyter Notebook.
+jupyter notebook
+
+Step 4: Open `notebooks/airline_satisfaction_analysis.ipynb`.
+
+Step 5: Run the notebook cells in order to perform data cleaning, analysis, and visualization.
+
+📌 Expected Outcomes
+- Understand passenger satisfaction patterns.
+- Identify services that may need improvement.
+- Explore how satisfaction varies across passenger groups.
+- Support airline service improvement using data-driven insights.
+
+⚠️ Limitations
+This project uses descriptive analysis to identify patterns and associations. It does not establish causation. Missing arrival-delay values are imputed for the cleaned dataset and should be considered when interpreting delay-related results.
+
+👩‍💻 Author
+Boomika Manivel
+
+
+
+
+*This project was developed for data analytics learning and portfolio demonstration.*
